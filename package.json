@@ -1,0 +1,7 @@
+{
+  "name": "meeting",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Townhall Records meetings gateway (M2): one gateway, markets US (HOA) and IN (RWA)",
+  "scripts": { "test": "bun test" }
+}
